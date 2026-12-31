@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#082B54" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/icons/mech-192.png" />
+    <link rel="apple-touch-icon" href="/icons/mech-192.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <title>小小机甲师</title>
+    <style>
+      #startup {
+        position: fixed;
+        inset: 0;
+        z-index: 100;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        background: radial-gradient(ellipse at 50% 42%, #158cd4, #063b7b 45%, #041632 86%);
+        color: white;
+        font:
+          700 16px/1.5 system-ui,
+          sans-serif;
+      }
+      #startup img {
+        width: min(38vw, 20vh, 154px);
+        height: auto;
+        border-radius: 28%;
+        box-shadow:
+          0 0 0 3px #8af6ff,
+          0 8px 0 #01204a,
+          0 12px 48px #06dfff77;
+      }
+      #startup strong {
+        margin: 24px 0 12px;
+        font-size: clamp(28px, 8.6vw, 42px);
+        font-weight: 950;
+        transform: skewX(-8deg);
+        text-shadow:
+          0 3px #062347,
+          0 5px #062347;
+      }
+      #startup b {
+        color: #ffd029;
+      }
+      #startup div {
+        width: min(210px, 64vw);
+        margin: 0 0 14px;
+        border-radius: 8px;
+        background: #042a5f;
+        border: 1px solid #65cfff;
+        padding: 3px;
+        overflow: hidden;
+      }
+      #startup div::before {
+        content: '';
+        display: block;
+        height: 8px;
+        border-radius: 6px;
+        background: linear-gradient(100deg, #00bcfe, #bcffff, #00bcfe);
+        background-size: 200% 100%;
+        animation: powerOn 1.5s linear infinite;
+      }
+      @keyframes powerOn {
+        to {
+          background-position: -200% 0;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #startup div::before {
+          animation: none;
+        }
+      }
+      #startup a {
+        position: absolute;
+        bottom: max(12px, env(safe-area-inset-bottom));
+        color: #d8f8ff;
+        padding: 12px;
+        visibility: hidden;
+        animation: retry 0s 12s forwards;
+      }
+      @keyframes retry {
+        to {
+          visibility: visible;
+        }
+      }
+    </style>
+  </head>
+  <body style="margin: 0; background: #082b54">
+    <section id="startup">
+      <img src="/icons/mech-192.png" width="192" height="192" alt="" />
+      <strong>
+        小小
+        <b>机甲师</b>
+      </strong>
+      <div aria-hidden="true"></div>
+      <span role="status">正在打开实验室…</span>
+      <a href="">重新加载</a>
+    </section>
+    <div id="app" inert></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-30",
+  "release": "514eca987c22",
+  "origin": "http://127.0.0.1:4180",
+  "manifest": {
+    "base": {
+      "files": 79,
+      "bytes": 3114333
+    },
+    "extended": {
+      "files": 12,
+      "bytes": 764128
+    }
+  },
+  "unit": {
+    "count": 64,
+    "passed": 64,
+    "files": {
+      "assembly.test.ts": 11,
+      "equipment-details.test.ts": 23,
+      "feedback.test.ts": 4,
+      "preview-worn.test.ts": 7,
+      "preview.test.ts": 1,
+      "quality.test.ts": 2,
+      "reaction.test.ts": 1,
+      "store.test.ts": 3,
+      "trial.test.ts": 9,
+      "validate.test.ts": 3
+    }
+  },
+  "playwright": {
+    "engine": "Chromium 161.0.8219.4",
+    "renderer": "SwiftShader",
+    "count": 23,
+    "passed": 23,
+    "tests": [
+      {
+        "file": "assembly.spec.ts",
+        "name": "P5-1 place by touch or drag, test the two latches and restore the unfinished step",
+        "status": "passed",
+        "durationMs": 25931,
+        "line": 5
+      },
+      {
+        "file": "assembly.spec.ts",
+        "name": "P5-2 undo the whole support and close an earless visor",
+        "status": "passed",
+        "durationMs": 24982,
+        "line": 67
+      },
+      {
+        "file": "assembly.spec.ts",
+        "name": "P6-1 empty, support only, independent glove and bypass of an unpowered cartridge",
+        "status": "passed",
+        "durationMs": 38972,
+        "line": 98
+      },
+      {
+        "file": "interface.spec.ts",
+        "name": "P2 touch targets, safe insets and compact layout in each portrait mode",
+        "status": "passed",
+        "durationMs": 22409,
+        "line": 30
+      },
+      {
+        "file": "interface.spec.ts",
+        "name": "P3/P4 body taps, category swipe, nested workbench and pinch preserve independent orientations",
+        "status": "passed",
+        "durationMs": 17966,
+        "line": 80
+      },
+      {
+        "file": "interface.spec.ts",
+        "name": "P8 rendering quality controls, idle cap, page visibility and automatic resume",
+        "status": "passed",
+        "durationMs": 18352,
+        "line": 129
+      },
+      {
+        "file": "interface.spec.ts",
+        "name": "P7 settings persist and real decoded sound stops when muted",
+        "status": "passed",
+        "durationMs": 27499,
+        "line": 166
+      },
+      {
+        "file": "interface.spec.ts",
+        "name": "P8 lost WebGL context pauses and restores the same active assembly",
+        "status": "passed",
+        "durationMs": 16166,
+        "line": 212
+      },
+      {
+        "file": "interface.spec.ts",
+        "name": "P6 worn mechanisms preview in place without starting a trial or losing the original angle",
+        "status": "passed",
+        "durationMs": 26085,
+        "line": 238
+      },
+      {
+        "file": "interface.spec.ts",
+        "name": "P1 wait for the first rendered pilot before revealing controls on a slow connection",
+        "status": "passed",
+        "durationMs": 7085,
+        "line": 260
+      },
+      {
+        "file": "mixed.spec.ts",
+        "name": "P7-2 swap the pack on the six-slot example, remove the diving helmet, keep hands and boots",
+        "status": "passed",
+        "durationMs": 53812,
+        "line": 5
+      },
+      {
+        "file": "mixed.spec.ts",
+        "name": "P7-3 three cores enhance only matching capabilities, removal keeps base abilities",
+        "status": "passed",
+        "durationMs": 79454,
+        "line": 49
+      },
+      {
+        "file": "offline.spec.ts",
+        "name": "P8-1 offline base, missing favorite and protected original after clearing downloaded resources",
+        "status": "passed",
+        "durationMs": 42672,
+        "line": 21
+      },
+      {
+        "file": "offline.spec.ts",
+        "name": "P8-2 quota, interruption, resume only missing, full offline and corrupt content recovery",
+        "status": "passed",
+        "durationMs": 60383,
+        "line": 75
+      },
+      {
+        "file": "toolchain.spec.ts",
+        "name": "GLB, WebGL 2, drag, pinch, trial power, resize and reload",
+        "status": "passed",
+        "durationMs": 39646,
+        "line": 3
+      },
+      {
+        "file": "trial.spec.ts",
+        "name": "P6-2 boots, hover, double jet flight, remove one support and undo",
+        "status": "passed",
+        "durationMs": 46564,
+        "line": 5
+      },
+      {
+        "file": "trial.spec.ts",
+        "name": "P6-3 watch and skip, fly and land, pick up and release the practice block",
+        "status": "passed",
+        "durationMs": 74929,
+        "line": 46
+      },
+      {
+        "file": "trial.spec.ts",
+        "name": "P7 underwater propeller, left and right heavy fists, return to edit from either action",
+        "status": "passed",
+        "durationMs": 68230,
+        "line": 83
+      },
+      {
+        "file": "update.spec.ts",
+        "name": "P8 update rejects incomplete releases and carries verified optional assets to a new offline version",
+        "status": "passed",
+        "durationMs": 36455,
+        "line": 23
+      },
+      {
+        "file": "workshop.spec.ts",
+        "name": "P7-4 custom painted cartridge keeps left latch, tray, step, variants and shoulder swaps",
+        "status": "passed",
+        "durationMs": 61878,
+        "line": 8
+      },
+      {
+        "file": "workshop.spec.ts",
+        "name": "P7-5 randomize, undo, clear, reset, restore previous project and download both photos",
+        "status": "passed",
+        "durationMs": 43308,
+        "line": 59
+      },
+      {
+        "file": "workshop.spec.ts",
+        "name": "write failure protects the live project, then succeeds after a retry",
+        "status": "passed",
+        "durationMs": 21534,
+        "line": 120
+      },
+      {
+        "file": "workshop.spec.ts",
+        "name": "an initial read failure keeps earlier work, favorites and the new in-memory build after retry",
+        "status": "passed",
+        "durationMs": 20451,
+        "line": 146
+      }
+    ]
+  },
+  "webkit": {
+    "webkit": "27.2",
+    "viewport": {
+      "width": 375,
+      "height": 812
+    },
+    "checks": [
+      "WebGL 2 scene and base cache",
+      "touch selection, chest assembly and jet boots",
+      "offline reload and IndexedDB",
+      "offline jet jump and return"
+    ],
+    "version": "514eca987c22"
+  },
+  "hardwareTrials": null
+}

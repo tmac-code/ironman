@@ -1,0 +1,166 @@
+{
+  "rows": [
+    {
+      "id": "flame-helmet",
+      "pieces": 4,
+      "mounts": 4,
+      "actions": [
+        "visor",
+        "earL",
+        "earR"
+      ]
+    },
+    {
+      "id": "flame-chest",
+      "pieces": 8,
+      "mounts": 8,
+      "actions": [
+        "core"
+      ]
+    },
+    {
+      "id": "flame-arms",
+      "pieces": 6,
+      "mounts": 6,
+      "actions": [
+        "fist",
+        "grab",
+        "pump"
+      ]
+    },
+    {
+      "id": "flame-legs",
+      "pieces": 1,
+      "mounts": 4,
+      "actions": [
+        "bend"
+      ]
+    },
+    {
+      "id": "flame-boots",
+      "pieces": 1,
+      "mounts": 2,
+      "actions": [
+        "toe",
+        "jump"
+      ]
+    },
+    {
+      "id": "flame-pack",
+      "pieces": 6,
+      "mounts": 6,
+      "actions": [
+        "rail",
+        "nozzle",
+        "hover"
+      ]
+    },
+    {
+      "id": "ocean-helmet",
+      "pieces": 1,
+      "mounts": 2,
+      "actions": [
+        "visor"
+      ]
+    },
+    {
+      "id": "ocean-chest",
+      "pieces": 3,
+      "mounts": 4,
+      "actions": [
+        "core"
+      ]
+    },
+    {
+      "id": "ocean-arms",
+      "pieces": 1,
+      "mounts": 4,
+      "actions": [
+        "spray"
+      ]
+    },
+    {
+      "id": "ocean-legs",
+      "pieces": 1,
+      "mounts": 4,
+      "actions": [
+        "fins"
+      ]
+    },
+    {
+      "id": "ocean-boots",
+      "pieces": 1,
+      "mounts": 2,
+      "actions": [
+        "kick"
+      ]
+    },
+    {
+      "id": "ocean-pack",
+      "pieces": 3,
+      "mounts": 3,
+      "actions": [
+        "propeller"
+      ]
+    },
+    {
+      "id": "thunder-helmet",
+      "pieces": 1,
+      "mounts": 1,
+      "actions": [
+        "lamp"
+      ]
+    },
+    {
+      "id": "thunder-chest",
+      "pieces": 3,
+      "mounts": 4,
+      "actions": [
+        "core"
+      ]
+    },
+    {
+      "id": "thunder-arms",
+      "pieces": 6,
+      "mounts": 6,
+      "actions": [
+        "fist",
+        "carry"
+      ]
+    },
+    {
+      "id": "thunder-legs",
+      "pieces": 1,
+      "mounts": 4,
+      "actions": [
+        "squat"
+      ]
+    },
+    {
+      "id": "thunder-boots",
+      "pieces": 1,
+      "mounts": 2,
+      "actions": [
+        "brace"
+      ]
+    },
+    {
+      "id": "thunder-pack",
+      "pieces": 1,
+      "mounts": 1,
+      "actions": [
+        "claw"
+      ]
+    }
+  ],
+  "tests": 49,
+  "combos": 27,
+  "memory": {
+    "geometries": 75,
+    "textures": 25
+  },
+  "released": {
+    "geometries": 0,
+    "textures": 0
+  }
+}

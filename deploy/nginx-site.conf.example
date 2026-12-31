@@ -1,0 +1,35 @@
+# Optional production template for a dedicated HTTPS origin.
+# Install inside http {} only after configuring your own hostname, certificate
+# and atomic release path. Serve the contents of dist/ at the origin root.
+server {
+    listen 443 ssl;
+    server_name mech.example.com;
+    ssl_certificate     /path/to/fullchain.pem;
+    ssl_certificate_key /path/to/privkey.pem;
+    root /srv/little-mech/current;
+    index index.html;
+
+    types {
+        text/html html;
+        text/css css;
+        text/javascript js mjs;
+        application/json json;
+        application/manifest+json webmanifest;
+        application/wasm wasm;
+        model/gltf-binary glb;
+        image/webp webp;
+        image/svg+xml svg;
+        image/png png;
+        audio/mpeg mp3;
+    }
+    default_type application/octet-stream;
+    gzip on;
+    gzip_min_length 1024;
+    gzip_types text/css text/javascript image/svg+xml application/manifest+json application/json;
+    add_header Cache-Control "no-cache";
+    location /assets/ {
+        add_header Cache-Control "public, max-age=31536000, immutable";
+        try_files $uri =404;
+    }
+    location / { try_files $uri $uri/ =404; }
+}

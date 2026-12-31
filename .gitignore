@@ -1,0 +1,32 @@
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+coverage/
+playwright-report/
+test-results/
+.local/
+*.blend[0-9]
+*.log
+.DS_Store
+__pycache__/
+
+# Artists' source files stay in the local inbox.
+design/incoming/**
+!design/incoming/**/
+!design/incoming/README.md
+!design/incoming/**/.gitkeep
+
+# Local concept art and drafts. Keep model exports and templates in Git.
+/design/*-styles-v1/
+/design/flame-vanguard-v1/
+/design/mech-realism-v1/
+/design/mech-film-v1/
+/design/assembly-v1/
+/design/mech-preview.png
+
+# Historical captures and review PDF. Release packs use models/ and library/.
+/docs/verification/game/
+/docs/verification/p1/
+/docs/verification/p6/
+/docs/verification/flame-art-review.pdf

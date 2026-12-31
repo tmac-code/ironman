@@ -1,0 +1,39 @@
+<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="sky" cx=".52" cy=".32" r=".8">
+      <stop stop-color="#30e5ff"/><stop offset=".55" stop-color="#0a72de"/><stop offset="1" stop-color="#02274e"/>
+    </radialGradient>
+    <linearGradient id="coat" x2="0" y2="1">
+      <stop stop-color="#ffdf5e"/><stop offset=".25" stop-color="#ff9417"/><stop offset=".81" stop-color="#ef4904"/><stop offset="1" stop-color="#b73706"/>
+    </linearGradient>
+    <linearGradient id="steel" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".55" stop-color="#edf6ff"/><stop offset="1" stop-color="#6797ce"/></linearGradient>
+    <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#245887"/><stop offset=".52" stop-color="#05142f"/><stop offset="1" stop-color="#112b52"/></linearGradient>
+    <g id="left">
+      <path d="M95 229 Q73 159 86 72 Q92 49 112 59 L203 132 Z" fill="url(#coat)"/>
+      <path d="M117 174 L111 100 170 143 Z" fill="#035278" stroke-width="7"/>
+      <path d="M124 152 L122 121 147 140 Z" fill="#65ffff" stroke="none"/>
+      <path d="M99 226 Q50 219 48 267 L53 325 Q61 353 104 354 Z" fill="url(#coat)"/>
+      <path d="M75 270 L77 315" stroke="#73f7ff" stroke-width="11"/>
+    </g>
+    <g id="eye">
+      <path d="M137 266 L222 294 242 324 Q161 319 137 266Z" fill="#29edff" stroke="#009ddb" stroke-width="6"/>
+      <path d="M149 276 L219 299 230 312 187 301Z" fill="white" stroke="none"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H512V512H0Z"/>
+  <g fill="none" stroke="#87faff" opacity=".43">
+    <circle cx="256" cy="256" r="210" stroke-width="3"/>
+    <circle cx="256" cy="256" r="227" stroke-width="12" stroke-dasharray="3 35"/>
+  </g>
+  <g id="helmet" stroke-width="13" stroke="#051c3a" stroke-linejoin="round" stroke-linecap="round">
+    <use href="#left"/><use href="#left" transform="translate(512) scale(-1 1)"/>
+    <path d="M83 245 Q96 106 256 102 Q416 106 429 245 L412 369 Q373 420 289 446 L223 446 Q139 420 100 369 Z" fill="url(#coat)"/>
+    <path d="M96 239 L125 191 212 170 300 170 387 191 416 239 411 358 357 409 286 444 226 444 155 409 101 358Z" fill="url(#steel)"/>
+    <path d="M120 244 Q257 203 392 244 L389 332 Q373 385 304 393 L286 370 226 370 208 393 Q139 385 123 332Z" fill="url(#glass)"/>
+    <path d="M176 126 Q256 92 336 126 L302 202 210 202Z" fill="url(#coat)" stroke-width="7"/>
+    <path d="M229 173H283L277 195H235Z" fill="#79ffff" stroke-width="8"/>
+    <path d="M138 255 Q256 221 374 255" fill="none" stroke="#4e86ab" stroke-width="5"/>
+    <use href="#eye"/><use href="#eye" transform="translate(512) scale(-1 1)"/>
+    <path d="M204 407 L232 389 H280L308 407" fill="none" stroke="#6080a9" stroke-width="8"/>
+  </g>
+</svg>

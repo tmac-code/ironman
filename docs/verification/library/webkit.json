@@ -1,0 +1,16 @@
+{
+  "webkit": "27.2",
+  "viewport": {
+    "width": 375,
+    "height": 812
+  },
+  "checks": [
+    "WebGL 2 scene and base cache",
+    "touch selection, chest assembly and jet boots",
+    "offline reload and IndexedDB",
+    "offline jet jump and return",
+    "imported pilot and wing mechanism",
+    "freeze, thrust-enabled dash and return"
+  ],
+  "version": "c261e79e5258"
+}

@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-31",
+  "release": "c261e79e5258",
+  "origin": "http://127.0.0.1:4180",
+  "manifest": {
+    "base": {
+      "files": 85,
+      "bytes": 3214668
+    },
+    "extended": {
+      "files": 14,
+      "bytes": 1179840
+    }
+  },
+  "unit": {
+    "count": 100,
+    "passed": 100
+  },
+  "chromium": [
+    {
+      "version": "a29b85a0564f",
+      "passed": 26,
+      "tests": [
+        "P5-1 place by touch or drag, test the two latches and restore the unfinished step",
+        "P5-2 undo the whole support and close an earless visor",
+        "P6-1 empty, support only, independent glove and bypass of an unpowered cartridge",
+        "P2 touch targets, safe insets and compact layout in each portrait mode",
+        "P3/P4 body taps, category swipe, nested workbench and pinch preserve independent orientations",
+        "P8 rendering quality controls, idle cap, page visibility and automatic resume",
+        "P7 settings persist and real decoded sound stops when muted",
+        "P8 lost WebGL context pauses and restores the same active assembly",
+        "P6 worn mechanisms preview in place without starting a trial or losing the original angle",
+        "P1 wait for the first rendered pilot before revealing controls on a slow connection",
+        "换人、整套换装、混搭、撤销与离线收藏",
+        "第四件背包支持拼装、卡扣、展开、冰冻和组合能力",
+        "紧凑屏上新增的驾驶员入口和四张背包卡可轻触",
+        "P7-2 swap the pack on the six-slot example, remove the diving helmet, keep hands and boots",
+        "P7-3 three cores enhance only matching capabilities, removal keeps base abilities",
+        "P8-1 offline base, missing favorite and protected original after clearing downloaded resources",
+        "P8-2 quota, interruption, resume only missing, full offline and corrupt content recovery",
+        "GLB, WebGL 2, drag, pinch, trial power, resize and reload",
+        "P6-2 boots, hover, double jet flight, remove one support and undo",
+        "P6-3 watch and skip, fly and land, pick up and release the practice block",
+        "P7 underwater propeller, left and right heavy fists, return to edit from either action",
+        "P8 update rejects incomplete releases and carries verified optional assets to a new offline version",
+        "P7-4 custom painted cartridge keeps left latch, tray, step, variants and shoulder swaps",
+        "P7-5 randomize, undo, clear, reset, restore previous project and download both photos",
+        "write failure protects the live project, then succeeds after a retry",
+        "an initial read failure keeps earlier work, favorites and the new in-memory build after retry"
+      ]
+    },
+    {
+      "version": "c261e79e5258",
+      "passed": 6,
+      "changedFiles": [
+        "/models/library/frost/pack-harness.webp",
+        "/models/library/frost/pack.glb",
+        "/models/library/frost/pack.webp"
+      ],
+      "tests": [
+        "换人、整套换装、混搭、撤销与离线收藏",
+        "第四件背包支持拼装、卡扣、展开、冰冻和组合能力",
+        "紧凑屏上新增的驾驶员入口和四张背包卡可轻触",
+        "P8-1 offline base, missing favorite and protected original after clearing downloaded resources",
+        "P8-2 quota, interruption, resume only missing, full offline and corrupt content recovery",
+        "P8 update rejects incomplete releases and carries verified optional assets to a new offline version"
+      ]
+    }
+  ],
+  "webkit": {
+    "webkit": "27.2",
+    "viewport": {
+      "width": 375,
+      "height": 812
+    },
+    "checks": [
+      "WebGL 2 scene and base cache",
+      "touch selection, chest assembly and jet boots",
+      "offline reload and IndexedDB",
+      "offline jet jump and return",
+      "imported pilot and wing mechanism",
+      "freeze, thrust-enabled dash and return"
+    ],
+    "version": "c261e79e5258"
+  },
+  "offlinePwa": true,
+  "physicalDevice": false,
+  "publicDeployment": false,
+  "samples": {
+    "packages": 14,
+    "glb": 29,
+    "warnings": 0,
+    "errors": 0
+  },
+  "archives": {
+    "little-mech-c261e79e5258.zip": {
+      "bytes": 2483508,
+      "sha256": "f5d00d2bb2fa81a617ba0fa395cd434b3203a370610722733671096e4c79d2f7"
+    },
+    "mech-models-c261e79e5258.zip": {
+      "bytes": 4798131,
+      "sha256": "e0563aea2625d9b98b1f607ac6a2055ac76697cb31a6900f2d4dec1206769ee3"
+    },
+    "mech-templates-c261e79e5258.zip": {
+      "bytes": 4360879,
+      "sha256": "10ae43e19ff5c65f7fb0c1acec67dcfa15a2f377dd2145cf91c03a6d9e60d928"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "id": "pilot-reference",
+  "kind": "character",
+  "name": "骨架参考",
+  "avatar": { "rig": "native", "blink": "Blink", "smile": "Smile" }
+}

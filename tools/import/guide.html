@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <title>小小机甲师 · 建模与交付手册</title>
+    <style>
+      @page {
+        size: A4;
+        margin: 0;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font:
+          15px/1.7 'Noto Sans CJK SC',
+          sans-serif;
+        color: #243d56;
+        background: #d8e5ed;
+      }
+      section {
+        background: #fff;
+        width: 210mm;
+        height: 296.7mm;
+        position: relative;
+        break-after: page;
+        padding: 11mm 14mm 0;
+        -webkit-print-color-adjust: exact;
+      }
+      section:last-child {
+        break-after: auto;
+      }
+      header,
+      footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font-size: 13px;
+        letter-spacing: 1px;
+        color: #51697f;
+      }
+      header {
+        border-bottom: 2px solid #10263e;
+        padding-bottom: 10px;
+      }
+      header b {
+        color: #10263e;
+        font-size: 16px;
+      }
+      header b:before {
+        display: inline-block;
+        content: '';
+        width: 19px;
+        height: 15px;
+        transform: skewX(-25deg);
+        background: #fb8b27;
+        box-shadow: 6px 0 #10263e;
+        margin-right: 18px;
+      }
+      h1 {
+        font-size: 35px;
+        line-height: 1.3;
+        margin: 21px 0 7px;
+        color: #10263e;
+      }
+      h2 {
+        font-size: 20px;
+        margin: 20px 0 7px;
+        line-height: 1.5;
+        color: #112c46;
+      }
+      p {
+        margin: 4px 0 7px;
+      }
+      strong {
+        color: #0b596e;
+      }
+      code,
+      pre {
+        font:
+          600 14px/1.6 'DejaVu Sans Mono',
+          monospace;
+        color: #125b70;
+      }
+      .lead {
+        font-size: 16px;
+        color: #40566d;
+        margin-bottom: 18px;
+      }
+      .topic {
+        color: #09758b;
+        font-weight: bold;
+      }
+      .photo {
+        width: 100%;
+        display: block;
+        border-radius: 8px;
+      }
+      .note {
+        margin-top: 16px;
+        border-left: 4px solid #ec8b32;
+        padding: 10px 16px;
+        background: #fff5e9;
+        font-size: 14.5px;
+      }
+      .note b {
+        color: #8e4106;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        text-align: left;
+        font-size: 14px;
+        margin-top: 11px;
+      }
+      th,
+      td {
+        padding: 7px 11px;
+        border-bottom: 1px solid #dce6ee;
+      }
+      th {
+        background: #e7f0f7;
+        color: #1a3d5c;
+        font-weight: bold;
+      }
+      td {
+        font-variant-numeric: tabular-nums;
+      }
+      td:first-child {
+        font-weight: bold;
+      }
+      .compact td,
+      .compact th {
+        padding: 4px 9px;
+      }
+      .duo {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+      }
+      .duo p {
+        font-size: 14.5px;
+      }
+      footer {
+        position: absolute;
+        left: 14mm;
+        right: 14mm;
+        bottom: 9mm;
+        border-top: 1px solid #ccd8e0;
+        padding-top: 10px;
+        font-size: 12px;
+      }
+      footer span {
+        font-family: monospace;
+        font-weight: bold;
+        color: #0b6076;
+      }
+      svg {
+        display: block;
+        width: 100%;
+        background: linear-gradient(0deg, #c3d7e5, #edf4f8 13%, #f4f8fb);
+        border-radius: 9px;
+        font-size: 15px;
+        font-weight: bold;
+        fill: #284258;
+      }
+      pre {
+        padding: 14px 16px;
+        border-radius: 7px;
+        background: #ecf4f7;
+        font-size: 13.5px;
+        margin: 14px 0 0;
+        line-height: 1.48;
+      }
+      .check {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+      .check li {
+        padding: 9px 0 9px 31px;
+        border-bottom: 1px solid #dce6ee;
+        position: relative;
+        font-size: 14.5px;
+      }
+      .check li:before {
+        content: '';
+        position: absolute;
+        left: 3px;
+        top: 14px;
+        width: 12px;
+        height: 12px;
+        border: 1.7px solid #127a90;
+        border-radius: 2px;
+      }
+      ul {
+        padding-left: 1.35em;
+        margin: 6px 0;
+      }
+      li {
+        margin: 3px 0;
+      }
+      li::marker {
+        color: #09758b;
+      }
+    </style>
+  </head>
+  <body>
+    <section>
+      <header>
+        <b>小小机甲师</b>
+        <div>
+          建模与交付手册　/　
+          <span class="topic">文件交付</span>
+        </div>
+      </header>
+      <main>
+        <h1>给新人物和机甲建模</h1>
+        <p class="lead">复制参考工程，保留关键层级，另存成自己的作品。交付时只需提供模型和配套文件。</p>
+        <img
+          class="photo"
+          src="/docs/verification/library/suit-fit.webp"
+          alt="六部位参考机甲在游戏中的三个角度"
+        />
+        <h2>选一份示例开始</h2>
+        <table>
+          <tr>
+            <th>任务</th>
+            <th>参考包中的起点</th>
+            <th>交付位置</th>
+          </tr>
+          <tr>
+            <td>新人物</td>
+            <td><code>design/templates/pilot.blend</code></td>
+            <td><code>characters/</code></td>
+          </tr>
+          <tr>
+            <td>整套机甲</td>
+            <td><code>design/templates/fitting.blend</code></td>
+            <td><code>suits/</code></td>
+          </tr>
+          <tr>
+            <td>单个部位</td>
+            <td>试装工程中的一个部位，分类见第 3 页</td>
+            <td>
+              <code>equipment/</code>
+              下对应分类
+            </td>
+          </tr>
+        </table>
+        <h2>每件作品用一个名字</h2>
+        <p>
+          交付位置均相对
+          <code>design/incoming/</code>
+          。可直接交内嵌贴图的 GLB 或打包资源的 BLEND。多个文件请放入一个文件夹或
+          ZIP，保留全部贴图、材质和相对路径。
+        </p>
+        <p>
+          例如
+          <code>suits/星海工程师.blend</code>
+          或
+          <code>equipment/wings/极光翼.zip</code>
+          。也接受 glTF 与 BIN、FBX、OBJ 与 MTL。建议随附正侧背设计图、配色和机构动作参考。
+        </p>
+        <div class="note">
+          <b>交给开发端</b>
+          　文件放好后，说明作品名及是否替换旧款。开发端负责适配、能力、图标、试装与游戏测试。新文件放入目录后不会自行覆盖游戏内容。
+        </div>
+      </main>
+      <footer>
+        美术交付参考　·　Blender 5.0　/　glTF 2.0
+        <span></span>
+      </footer>
+    </section>
+
+    <section>
+      <header>
+        <b>小小机甲师</b>
+        <div>
+          建模与交付手册　/　
+          <span class="topic">人物骨架</span>
+        </div>
+      </header>
+      <main>
+        <h1>标准站姿与 15 个挂点</h1>
+        <p class="lead">双臂放松下垂，脚底落在地面。L 与 R 按人物自身的左右命名。下图取自参考骨架。</p>
+        <!--SOCKETS-->
+        <div class="duo">
+          <div>
+            <h2>坐标和尺度</h2>
+            <p>
+              glTF 以 +Y 向上、+Z 朝前、+X 指向人物左侧。Blender 以 +Z 向上、−Y 朝前，导出时使用 Y Up。脚底 Y
+              = 0，参考身高约 5.58。
+            </p>
+          </div>
+          <div>
+            <h2>绑定要求</h2>
+            <p>
+              保留标准骨名或附对应表。可增加中间骨骼。按新体型调整关节与权重，避免非均匀或负缩放。手掌、头发和饰品建议独立绑定。
+            </p>
+          </div>
+        </div>
+        <table class="compact">
+          <tr>
+            <th>主干或双侧关节</th>
+            <th>主要挂点高度 Y</th>
+            <th>从上到下的对应部位</th>
+          </tr>
+          <tr>
+            <td>中线</td>
+            <td><code>4.490 / 2.960 / 2.740</code></td>
+            <td>头、脊柱、骨盆</td>
+          </tr>
+          <tr>
+            <td>上肢</td>
+            <td><code>4.056 / 3.318 / 2.653</code></td>
+            <td>肩、肘、腕</td>
+          </tr>
+          <tr>
+            <td>下肢</td>
+            <td><code>2.740 / 1.465 / 0.306</code></td>
+            <td>髋、膝、踝</td>
+          </tr>
+        </table>
+        <div class="note">
+          <b>表情与穿戴</b>
+          　参考工程中有 Blink 和 Smile
+          两个形态键。请测试眨眼、微笑和抬臂，确认戴头盔后看不到穿出的头发，穿手套后没有双层手掌。
+        </div>
+      </main>
+      <footer>
+        精确坐标　·　design/templates/anchors.json
+        <span></span>
+      </footer>
+    </section>
+
+    <section>
+      <header>
+        <b>小小机甲师</b>
+        <div>
+          建模与交付手册　/　
+          <span class="topic">机甲分件</span>
+        </div>
+      </header>
+      <main>
+        <h1>把机甲装在关节上</h1>
+        <p class="lead">选择试装工程时，直接在人物身上改造。独立建模时，每个挂点以对应关节为局部原点。</p>
+        <h2>在 fitting.blend 中工作</h2>
+        <ul>
+          <li>通过大纲视图切换 01～06 部位集合。00 是参考人台，07 是共用的闪电核心。</li>
+          <li>
+            在原有
+            <code>at_*</code>
+            挂点和活动转轴下替换网格。保留部位根、零件层、骨架、约束与场景属性。移动挂点时不要应用约束或再次扣减关节坐标。
+          </li>
+          <li>将另存的 BLEND 交给开发端。按投放目录提取整套或单个部位，自动移除参考物体。</li>
+        </ul>
+        <h2>独立出件时的命名</h2>
+        <table>
+          <tr>
+            <th>部位</th>
+            <th>单件分类</th>
+            <th>套装内文件名</th>
+            <th>挂点名，省略 at_</th>
+          </tr>
+          <tr>
+            <td>头盔</td>
+            <td><code>helmets/</code></td>
+            <td><code>helmet.glb</code></td>
+            <td>head</td>
+          </tr>
+          <tr>
+            <td>胸甲</td>
+            <td><code>chests/</code></td>
+            <td><code>chest.glb</code></td>
+            <td>spine、armL/R、pelvis</td>
+          </tr>
+          <tr>
+            <td>手臂</td>
+            <td><code>arms/</code></td>
+            <td><code>arms.glb</code></td>
+            <td>armL/R、foreL/R、handL/R</td>
+          </tr>
+          <tr>
+            <td>腿甲</td>
+            <td><code>legs/</code></td>
+            <td><code>legs.glb</code></td>
+            <td>thighL/R、shinL/R、pelvis</td>
+          </tr>
+          <tr>
+            <td>战靴</td>
+            <td><code>boots/</code></td>
+            <td><code>boots.glb</code></td>
+            <td>footL/R</td>
+          </tr>
+          <tr>
+            <td>背部</td>
+            <td>
+              <code>packs/</code>
+              或
+              <code>wings/</code>
+            </td>
+            <td><code>pack.glb</code></td>
+            <td>spine</td>
+          </tr>
+        </table>
+        <div class="duo">
+          <div>
+            <h2>整套与单件</h2>
+            <p>
+              整套可交六个文件，或一个文件含六个同名顶层空物体。每个部位由平级零件组成。整体件名为
+              unit，零件组应无位移和旋转、缩放为 1。
+            </p>
+            <p>左右肢体各挂对应关节。活动网格不要跨越肘、膝，面罩、喷口和翼轴要保留真实转轴。</p>
+          </div>
+          <div>
+            <h2>左右翼层级示例</h2>
+            <pre>
+harness
+  └ at_spine → 背座网格
+wingL
+  └ at_spineWingL
+      └ foldL → 左翼网格
+wingR
+  └ at_spineWingR
+      └ foldR → 右翼网格</pre>
+          </div>
+        </div>
+        <div class="note">
+          <b>挂点示例</b>
+          　参考头盔相对 head 向上 0.448，向后 0.036。挂点写成 (0, 0.448, −0.036)，装到身上后的高度为 4.490 +
+          0.448 = 4.938。背包和飞翼共用一个背部位置。
+        </div>
+      </main>
+      <footer>
+        示例文件　·　design/templates/suits/suit-reference/
+        <span></span>
+      </footer>
+    </section>
+
+    <section>
+      <header>
+        <b>小小机甲师</b>
+        <div>
+          建模与交付手册　/　
+          <span class="topic">材质与验收</span>
+        </div>
+      </header>
+      <main>
+        <h1>从外轮廓到活动间隙</h1>
+        <p class="lead">先对齐正侧背轮廓和色块比例，再补结构缝、倒角和小型标识。试装时检查收拢与展开两端。</p>
+        <img
+          class="photo"
+          src="/docs/verification/library/frost-fit.webp"
+          alt="霜翼背座的侧面贴合与背部展开"
+        />
+        <div class="duo">
+          <div>
+            <h2>材质命名</h2>
+            <p>
+              可换色外壳推荐
+              <code>enamel</code>
+              。发光区用
+              <code>energy</code>
+              、
+              <code>lens</code>
+              或
+              <code>lightning</code>
+              。标识、玻璃和金属边框单独分材质。
+            </p>
+          </div>
+          <div>
+            <h2>手机端建议</h2>
+            <p>
+              人物控制在 6 万三角面内，单部位 3 万以内。每个独立模型尽量少于 48 个绘制分组。常用贴图
+              1024，重点部位 2048。
+            </p>
+          </div>
+        </div>
+        <h2>发出文件前逐项核对</h2>
+        <ul class="check">
+          <li>倒角、甲片厚度和主要结构缝能在小屏看清。避免重叠面和透明面闪烁。</li>
+          <li>使用 PBR 材质，烘焙程序节点。底色和自发光采用 sRGB，法线等数据贴图用 Non-Color。</li>
+          <li>抬手、屈膝、张开飞翼时，关节可转动。背座接触人体，甲片没有明显穿插。</li>
+          <li>贴图和 BIN、MTL 放在包内，或直接打包进工程。删除无关灯光、相机和场景。</li>
+          <li>重开交付副本，确认颜色、比例、层级和贴图。请保留原始工程和一份设计参考图。</li>
+        </ul>
+      </main>
+      <footer>
+        更多细节　·　docs/model-import.md
+        <span></span>
+      </footer>
+    </section>
+  </body>
+</html>

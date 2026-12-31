@@ -1,0 +1,13 @@
+{
+  "id": "suit-reference",
+  "kind": "suit",
+  "name": "分件参考",
+  "items": [
+    { "slot": "helmet", "name": "参考头盔", "template": "flame" },
+    { "slot": "chest", "name": "参考胸甲", "template": "flame" },
+    { "slot": "arms", "name": "参考手臂", "template": "flame" },
+    { "slot": "legs", "name": "参考腿甲", "template": "flame" },
+    { "slot": "boots", "name": "参考战靴", "template": "flame" },
+    { "slot": "pack", "name": "参考背包", "template": "flame" }
+  ]
+}

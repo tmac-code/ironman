@@ -1,0 +1,645 @@
+{
+  "asset-9df01e37ccb8": {
+    "kind": "character",
+    "models": {
+      "character": {
+        "triangles": 15596,
+        "primitives": 67,
+        "dimensions": [
+          2.062,
+          5.58,
+          1.038
+        ],
+        "bytes": 187244,
+        "validatorWarnings": 0,
+        "textures": 0,
+        "skins": 0
+      }
+    },
+    "views": [
+      {
+        "draws": 67,
+        "triangles": 15596
+      },
+      {
+        "draws": 98,
+        "triangles": 65856
+      },
+      {
+        "draws": 98,
+        "triangles": 65856
+      }
+    ]
+  },
+  "fbx-guide": {
+    "kind": "equipment",
+    "models": {
+      "helmet": {
+        "triangles": 80,
+        "primitives": 1,
+        "dimensions": [
+          0.7418,
+          0.78,
+          0.78
+        ],
+        "bytes": 5616,
+        "validatorWarnings": 0,
+        "textures": 0,
+        "skins": 0
+      }
+    },
+    "views": [
+      {
+        "draws": 6,
+        "triangles": 15676
+      },
+      {
+        "draws": 6,
+        "triangles": 15676
+      },
+      {
+        "draws": 6,
+        "triangles": 15676
+      }
+    ]
+  },
+  "foreign": {
+    "kind": "character",
+    "models": {
+      "character": {
+        "triangles": 15596,
+        "primitives": 21,
+        "dimensions": [
+          2.062,
+          5.58,
+          1.038
+        ],
+        "bytes": 403796,
+        "validatorWarnings": 0,
+        "textures": 0,
+        "skins": 1
+      }
+    },
+    "views": [
+      {
+        "draws": 21,
+        "triangles": 15596
+      },
+      {
+        "draws": 56,
+        "triangles": 67208
+      },
+      {
+        "draws": 56,
+        "triangles": 67208
+      }
+    ]
+  },
+  "guide": {
+    "kind": "suit",
+    "models": {
+      "helmet": {
+        "triangles": 8564,
+        "primitives": 22,
+        "dimensions": [
+          1.2373,
+          1.3028,
+          1.2885
+        ],
+        "bytes": 112432,
+        "validatorWarnings": 0,
+        "textures": 0,
+        "skins": 0
+      },
+      "chest": {
+        "triangles": 4952,
+        "primitives": 20,
+        "dimensions": [
+          1.1335,
+          1.4313,
+          0.794
+        ],
+        "bytes": 99660,
+        "validatorWarnings": 0,
+        "textures": 0,
+        "skins": 0
+      },
+      "arms": {
+        "triangles": 6336,
+        "primitives": 80,
+        "dimensions": [
+          0.74,
+          0.87,
+          0.52
+        ],
+        "bytes": 109916,
+        "validatorWarnings": 0,
+        "textures": 0,
+        "skins": 0
+      },
+      "legs": {
+        "triangles": 6976,
+        "primitives": 36,
+        "dimensions": [
+          0.8617,
+          1.369,
+          0.7349
+        ],
+        "bytes": 112704,
+        "validatorWarnings": 0,
+        "textures": 0,
+        "skins": 0
+      },
+      "boots": {
+        "triangles": 7624,
+        "primitives": 32,
+        "dimensions": [
+          0.538,
+          0.531,
+          0.9565
+        ],
+        "bytes": 83404,
+        "validatorWarnings": 0,
+        "textures": 0,
+        "skins": 0
+      },
+      "pack": {
+        "triangles": 4232,
+        "primitives": 29,
+        "dimensions": [
+          1.398,
+          1.15,
+          0.603
+        ],
+        "bytes": 69152,
+        "validatorWarnings": 0,
+        "textures": 0,
+        "skins": 0
+      }
+    },
+    "views": [
+      {
+        "draws": 217,
+        "triangles": 63616
+      },
+      {
+        "draws": 227,
+        "triangles": 65856
+      },
+      {
+        "draws": 227,
+        "triangles": 65856
+      }
+    ]
+  },
+  "guide-shoes": {
+    "kind": "equipment",
+    "models": {
+      "boots": {
+        "triangles": 7624,
+        "primitives": 32,
+        "dimensions": [
+          0.538,
+          0.531,
+          0.9565
+        ],
+        "bytes": 83416,
+        "validatorWarnings": 0,
+        "textures": 0,
+        "skins": 0
+      }
+    },
+    "views": [
+      {
+        "draws": 37,
+        "triangles": 23220
+      },
+      {
+        "draws": 37,
+        "triangles": 23220
+      },
+      {
+        "draws": 37,
+        "triangles": 23220
+      }
+    ]
+  },
+  "obj-bundle": {
+    "kind": "equipment",
+    "models": {
+      "helmet": {
+        "triangles": 80,
+        "primitives": 1,
+        "dimensions": [
+          0.7418,
+          0.78,
+          0.78
+        ],
+        "bytes": 5752,
+        "validatorWarnings": 0,
+        "textures": 0,
+        "skins": 0
+      }
+    },
+    "views": [
+      {
+        "draws": 6,
+        "triangles": 15676
+      },
+      {
+        "draws": 6,
+        "triangles": 15676
+      },
+      {
+        "draws": 6,
+        "triangles": 15676
+      }
+    ]
+  },
+  "obj-guide": {
+    "kind": "equipment",
+    "models": {
+      "helmet": {
+        "triangles": 80,
+        "primitives": 1,
+        "dimensions": [
+          0.7418,
+          0.78,
+          0.78
+        ],
+        "bytes": 5476,
+        "validatorWarnings": 0,
+        "textures": 0,
+        "skins": 0
+      }
+    },
+    "views": [
+      {
+        "draws": 6,
+        "triangles": 15676
+      },
+      {
+        "draws": 6,
+        "triangles": 15676
+      },
+      {
+        "draws": 6,
+        "triangles": 15676
+      }
+    ]
+  },
+  "pilot-reference": {
+    "kind": "character",
+    "models": {
+      "character": {
+        "triangles": 15596,
+        "primitives": 21,
+        "dimensions": [
+          2.062,
+          5.58,
+          1.038
+        ],
+        "bytes": 403604,
+        "validatorWarnings": 0,
+        "textures": 0,
+        "skins": 1
+      }
+    },
+    "views": [
+      {
+        "draws": 21,
+        "triangles": 15596
+      },
+      {
+        "draws": 56,
+        "triangles": 67208
+      },
+      {
+        "draws": 56,
+        "triangles": 67208
+      }
+    ]
+  },
+  "source-rig": {
+    "kind": "character",
+    "models": {
+      "character": {
+        "triangles": 15596,
+        "primitives": 21,
+        "dimensions": [
+          2.062,
+          5.58,
+          1.038
+        ],
+        "bytes": 403604,
+        "validatorWarnings": 0,
+        "textures": 0,
+        "skins": 1
+      }
+    },
+    "views": [
+      {
+        "draws": 21,
+        "triangles": 15596
+      },
+      {
+        "draws": 56,
+        "triangles": 67208
+      },
+      {
+        "draws": 56,
+        "triangles": 67208
+      }
+    ]
+  },
+  "suit-reference": {
+    "kind": "suit",
+    "models": {
+      "arms": {
+        "triangles": 6336,
+        "primitives": 80,
+        "dimensions": [
+          0.74,
+          0.87,
+          0.52
+        ],
+        "bytes": 108576,
+        "validatorWarnings": 0,
+        "textures": 0,
+        "skins": 0
+      },
+      "boots": {
+        "triangles": 7624,
+        "primitives": 32,
+        "dimensions": [
+          0.538,
+          0.531,
+          0.9565
+        ],
+        "bytes": 83404,
+        "validatorWarnings": 0,
+        "textures": 0,
+        "skins": 0
+      },
+      "chest": {
+        "triangles": 4952,
+        "primitives": 20,
+        "dimensions": [
+          1.1335,
+          1.4313,
+          0.794
+        ],
+        "bytes": 99200,
+        "validatorWarnings": 0,
+        "textures": 0,
+        "skins": 0
+      },
+      "helmet": {
+        "triangles": 8564,
+        "primitives": 22,
+        "dimensions": [
+          1.2373,
+          1.3028,
+          1.2885
+        ],
+        "bytes": 111764,
+        "validatorWarnings": 0,
+        "textures": 0,
+        "skins": 0
+      },
+      "legs": {
+        "triangles": 6976,
+        "primitives": 36,
+        "dimensions": [
+          0.8617,
+          1.369,
+          0.7349
+        ],
+        "bytes": 112332,
+        "validatorWarnings": 0,
+        "textures": 0,
+        "skins": 0
+      },
+      "pack": {
+        "triangles": 4232,
+        "primitives": 29,
+        "dimensions": [
+          1.398,
+          1.15,
+          0.603
+        ],
+        "bytes": 69116,
+        "validatorWarnings": 0,
+        "textures": 0,
+        "skins": 0
+      }
+    },
+    "views": [
+      {
+        "draws": 217,
+        "triangles": 63616
+      },
+      {
+        "draws": 227,
+        "triangles": 65856
+      },
+      {
+        "draws": 227,
+        "triangles": 65856
+      }
+    ]
+  },
+  "textured": {
+    "kind": "equipment",
+    "models": {
+      "helmet": {
+        "triangles": 8564,
+        "primitives": 22,
+        "dimensions": [
+          1.2373,
+          1.3028,
+          1.2885
+        ],
+        "bytes": 113368,
+        "validatorWarnings": 0,
+        "textures": 1,
+        "skins": 0
+      }
+    },
+    "views": [
+      {
+        "draws": 17,
+        "triangles": 21920
+      },
+      {
+        "draws": 27,
+        "triangles": 24160
+      },
+      {
+        "draws": 27,
+        "triangles": 24160
+      }
+    ]
+  },
+  "unified": {
+    "kind": "suit",
+    "models": {
+      "helmet": {
+        "triangles": 8564,
+        "primitives": 22,
+        "dimensions": [
+          1.2373,
+          1.3028,
+          1.2885
+        ],
+        "bytes": 111756,
+        "validatorWarnings": 0,
+        "textures": 0,
+        "skins": 0
+      },
+      "chest": {
+        "triangles": 4952,
+        "primitives": 20,
+        "dimensions": [
+          1.1335,
+          1.4313,
+          0.794
+        ],
+        "bytes": 99204,
+        "validatorWarnings": 0,
+        "textures": 0,
+        "skins": 0
+      },
+      "arms": {
+        "triangles": 6336,
+        "primitives": 80,
+        "dimensions": [
+          0.74,
+          0.87,
+          0.52
+        ],
+        "bytes": 108556,
+        "validatorWarnings": 0,
+        "textures": 0,
+        "skins": 0
+      },
+      "legs": {
+        "triangles": 6976,
+        "primitives": 36,
+        "dimensions": [
+          0.8617,
+          1.369,
+          0.7349
+        ],
+        "bytes": 112292,
+        "validatorWarnings": 0,
+        "textures": 0,
+        "skins": 0
+      },
+      "boots": {
+        "triangles": 7624,
+        "primitives": 32,
+        "dimensions": [
+          0.538,
+          0.531,
+          0.9565
+        ],
+        "bytes": 83396,
+        "validatorWarnings": 0,
+        "textures": 0,
+        "skins": 0
+      },
+      "pack": {
+        "triangles": 4232,
+        "primitives": 29,
+        "dimensions": [
+          1.398,
+          1.15,
+          0.603
+        ],
+        "bytes": 69108,
+        "validatorWarnings": 0,
+        "textures": 0,
+        "skins": 0
+      }
+    },
+    "views": [
+      {
+        "draws": 217,
+        "triangles": 63616
+      },
+      {
+        "draws": 227,
+        "triangles": 65856
+      },
+      {
+        "draws": 227,
+        "triangles": 65856
+      }
+    ]
+  },
+  "wing-reference": {
+    "kind": "equipment",
+    "models": {
+      "pack": {
+        "triangles": 7608,
+        "primitives": 29,
+        "dimensions": [
+          2.5355,
+          2.288,
+          0.878
+        ],
+        "bytes": 143712,
+        "validatorWarnings": 0,
+        "textures": 0,
+        "skins": 0
+      }
+    },
+    "views": [
+      {
+        "draws": 34,
+        "triangles": 23204
+      },
+      {
+        "draws": 34,
+        "triangles": 23204
+      },
+      {
+        "draws": 34,
+        "triangles": 23204
+      }
+    ]
+  },
+  "zip-guide": {
+    "kind": "equipment",
+    "models": {
+      "helmet": {
+        "triangles": 8564,
+        "primitives": 22,
+        "dimensions": [
+          1.2373,
+          1.3028,
+          1.2885
+        ],
+        "bytes": 111764,
+        "validatorWarnings": 0,
+        "textures": 0,
+        "skins": 0
+      }
+    },
+    "views": [
+      {
+        "draws": 17,
+        "triangles": 21920
+      },
+      {
+        "draws": 27,
+        "triangles": 24160
+      },
+      {
+        "draws": 27,
+        "triangles": 24160
+      }
+    ]
+  }
+}

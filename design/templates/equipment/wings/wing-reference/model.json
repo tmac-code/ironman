@@ -1,0 +1,26 @@
+{
+  "id": "wing-reference",
+  "kind": "equipment",
+  "name": "飞翼参考",
+  "items": [
+    {
+      "slot": "pack",
+      "name": "霜翼",
+      "light": "#6deeff",
+      "paint": ["enamel"],
+      "parts": [
+        { "id": "harness", "name": "冰晶背座" },
+        { "id": "wingL", "name": "左冰翼", "parent": "harness", "side": "L", "locks": ["center"] },
+        { "id": "wingR", "name": "右冰翼", "parent": "harness", "side": "R", "locks": ["center"] }
+      ],
+      "rules": [
+        { "actions": ["wings", "hover", "freeze"], "hands": ["L", "R"] },
+        { "needs": ["thrust"], "actions": ["fly", "dash"] }
+      ],
+      "drivers": [
+        { "node": "foldL", "input": "open", "property": "rotation", "axis": "z", "amount": -1.04 },
+        { "node": "foldR", "input": "open", "property": "rotation", "axis": "z", "amount": 1.04 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,391 @@
+{
+  "origin": "http://127.0.0.1:4180",
+  "browser": "161.0.8219.4",
+  "gpu": "SwiftShader",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "connection": {
+    "offline": false,
+    "downloadThroughput": 2500000,
+    "uploadThroughput": 1250000,
+    "latency": 40
+  },
+  "version": "514eca987c22",
+  "launches": [
+    {
+      "ms": 2570,
+      "bytes": 645853,
+      "decoded": 1297662,
+      "initialFiles": [
+        "/",
+        "/assets/index-DMIToOWg.js",
+        "/icons/mech-192.png",
+        "/assets/Workshop-U7QA5PMH.js",
+        "/assets/three-DJtM_6Uw.js",
+        "/assets/_plugin-vue_export-helper-CvK8sx4v.js",
+        "/assets/Workshop-D3whP1yR.css",
+        "/icons/flame-helmet.webp",
+        "/icons/ocean-helmet.webp",
+        "/icons/thunder-helmet.webp",
+        "/models/characters/boy.glb"
+      ],
+      "quality": "standard"
+    },
+    {
+      "ms": 1525,
+      "bytes": 645853,
+      "decoded": 1297662,
+      "initialFiles": [
+        "/",
+        "/assets/index-DMIToOWg.js",
+        "/icons/mech-192.png",
+        "/assets/Workshop-U7QA5PMH.js",
+        "/assets/three-DJtM_6Uw.js",
+        "/assets/_plugin-vue_export-helper-CvK8sx4v.js",
+        "/assets/Workshop-D3whP1yR.css",
+        "/icons/flame-helmet.webp",
+        "/icons/ocean-helmet.webp",
+        "/icons/thunder-helmet.webp",
+        "/models/characters/boy.glb"
+      ],
+      "quality": "standard"
+    },
+    {
+      "ms": 1354,
+      "bytes": 645853,
+      "decoded": 1297662,
+      "initialFiles": [
+        "/",
+        "/assets/index-DMIToOWg.js",
+        "/icons/mech-192.png",
+        "/assets/Workshop-U7QA5PMH.js",
+        "/assets/three-DJtM_6Uw.js",
+        "/assets/_plugin-vue_export-helper-CvK8sx4v.js",
+        "/assets/Workshop-D3whP1yR.css",
+        "/icons/flame-helmet.webp",
+        "/icons/ocean-helmet.webp",
+        "/icons/thunder-helmet.webp",
+        "/models/characters/boy.glb"
+      ],
+      "quality": "standard"
+    }
+  ],
+  "scenes": [
+    {
+      "phase": "initial",
+      "frames": 8,
+      "avgFps": 15.8,
+      "triangles": 27512,
+      "calls": 26,
+      "textures": 4,
+      "geometries": 26,
+      "levels": [
+        "standard"
+      ]
+    },
+    {
+      "phase": "idle",
+      "frames": 25,
+      "avgFps": 8.7,
+      "triangles": 27512,
+      "calls": 26,
+      "textures": 4,
+      "geometries": 26,
+      "levels": [
+        "standard"
+      ]
+    },
+    {
+      "phase": "rotation",
+      "frames": 19,
+      "avgFps": 8.7,
+      "triangles": 27512,
+      "calls": 26,
+      "textures": 4,
+      "geometries": 26,
+      "levels": [
+        "standard",
+        "low"
+      ]
+    },
+    {
+      "phase": "closeup",
+      "frames": 13,
+      "avgFps": 6,
+      "triangles": 46256,
+      "calls": 37,
+      "textures": 6,
+      "geometries": 36,
+      "levels": [
+        "low"
+      ]
+    },
+    {
+      "phase": "equip-flame",
+      "frames": 24,
+      "avgFps": 5,
+      "triangles": 75532,
+      "calls": 53,
+      "textures": 15,
+      "geometries": 57,
+      "levels": [
+        "low"
+      ]
+    },
+    {
+      "phase": "flame",
+      "frames": 7,
+      "avgFps": 4,
+      "triangles": 75532,
+      "calls": 53,
+      "textures": 15,
+      "geometries": 57,
+      "levels": [
+        "low"
+      ]
+    },
+    {
+      "phase": "transform-flame",
+      "frames": 26,
+      "avgFps": 2.5,
+      "triangles": 78780,
+      "calls": 59,
+      "textures": 15,
+      "geometries": 63,
+      "levels": [
+        "low"
+      ]
+    },
+    {
+      "phase": "飞行",
+      "frames": 12,
+      "avgFps": 3.3,
+      "triangles": 78780,
+      "calls": 59,
+      "textures": 15,
+      "geometries": 63,
+      "levels": [
+        "low"
+      ]
+    },
+    {
+      "phase": "return-flame",
+      "frames": 4,
+      "avgFps": 3.3,
+      "triangles": 78780,
+      "calls": 59,
+      "textures": 15,
+      "geometries": 63,
+      "levels": [
+        "low"
+      ]
+    },
+    {
+      "phase": "equip-ocean",
+      "frames": 21,
+      "avgFps": 3.8,
+      "triangles": 81232,
+      "calls": 55,
+      "textures": 23,
+      "geometries": 81,
+      "levels": [
+        "low"
+      ]
+    },
+    {
+      "phase": "ocean",
+      "frames": 8,
+      "avgFps": 5,
+      "triangles": 51732,
+      "calls": 40,
+      "textures": 21,
+      "geometries": 81,
+      "levels": [
+        "low"
+      ]
+    },
+    {
+      "phase": "transform-ocean",
+      "frames": 3,
+      "avgFps": 4.9,
+      "triangles": 51732,
+      "calls": 40,
+      "textures": 21,
+      "geometries": 81,
+      "levels": [
+        "low"
+      ]
+    },
+    {
+      "phase": "潜水",
+      "frames": 15,
+      "avgFps": 5,
+      "triangles": 54686,
+      "calls": 47,
+      "textures": 21,
+      "geometries": 87,
+      "levels": [
+        "low"
+      ]
+    },
+    {
+      "phase": "return-ocean",
+      "frames": 3,
+      "avgFps": 2.1,
+      "triangles": 54686,
+      "calls": 47,
+      "textures": 21,
+      "geometries": 87,
+      "levels": [
+        "low"
+      ]
+    },
+    {
+      "phase": "equip-thunder",
+      "frames": 21,
+      "avgFps": 4.4,
+      "triangles": 57712,
+      "calls": 46,
+      "textures": 28,
+      "geometries": 105,
+      "levels": [
+        "low"
+      ]
+    },
+    {
+      "phase": "thunder",
+      "frames": 8,
+      "avgFps": 5.1,
+      "triangles": 51908,
+      "calls": 40,
+      "textures": 27,
+      "geometries": 105,
+      "levels": [
+        "low"
+      ]
+    },
+    {
+      "phase": "transform-thunder",
+      "frames": 3,
+      "avgFps": 2.7,
+      "triangles": 51908,
+      "calls": 40,
+      "textures": 27,
+      "geometries": 105,
+      "levels": [
+        "low"
+      ]
+    },
+    {
+      "phase": "搬运",
+      "frames": 16,
+      "avgFps": 4.2,
+      "triangles": 51956,
+      "calls": 41,
+      "textures": 27,
+      "geometries": 105,
+      "levels": [
+        "low"
+      ]
+    },
+    {
+      "phase": "return-thunder",
+      "frames": 4,
+      "avgFps": 3.1,
+      "triangles": 51956,
+      "calls": 41,
+      "textures": 27,
+      "geometries": 105,
+      "levels": [
+        "low"
+      ]
+    },
+    {
+      "phase": "high",
+      "frames": 9,
+      "avgFps": 10.8,
+      "triangles": 66152,
+      "calls": 41,
+      "textures": 28,
+      "geometries": 105,
+      "levels": [
+        "high"
+      ]
+    },
+    {
+      "phase": "mixed-high",
+      "frames": 14,
+      "avgFps": 4,
+      "triangles": 86460,
+      "calls": 53,
+      "textures": 30,
+      "geometries": 105,
+      "levels": [
+        "high"
+      ]
+    },
+    {
+      "phase": "mixed-flight",
+      "frames": 20,
+      "avgFps": 3.2,
+      "triangles": 88456,
+      "calls": 58,
+      "textures": 28,
+      "geometries": 105,
+      "levels": [
+        "high"
+      ]
+    },
+    {
+      "phase": "packs-1",
+      "frames": 11,
+      "avgFps": 3.3,
+      "triangles": 87812,
+      "calls": 55,
+      "textures": 30,
+      "geometries": 105,
+      "levels": [
+        "high"
+      ]
+    },
+    {
+      "phase": "packs-2",
+      "frames": 16,
+      "avgFps": 3.6,
+      "triangles": 87812,
+      "calls": 55,
+      "textures": 30,
+      "geometries": 105,
+      "levels": [
+        "high"
+      ]
+    },
+    {
+      "phase": "packs-3",
+      "frames": 11,
+      "avgFps": 3.5,
+      "triangles": 87812,
+      "calls": 55,
+      "textures": 30,
+      "geometries": 105,
+      "levels": [
+        "high"
+      ]
+    },
+    {
+      "phase": "packs-4",
+      "frames": 12,
+      "avgFps": 3,
+      "triangles": 87812,
+      "calls": 55,
+      "textures": 30,
+      "geometries": 105,
+      "levels": [
+        "high"
+      ]
+    }
+  ],
+  "problems": []
+}
